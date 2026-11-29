@@ -4,7 +4,7 @@ IT leader and coach from Germany. No coding for a living anymore, but fullstack 
 
 ## What I do
 
-- 🧭 IT leadership: teams, architecture and everything around it
+- 🧭 IT leadership: teams, peope, engineering and everything around it
 - 🧠 Coaching: [patthecoach.de](https://patthecoach.de)
 - ✍️ Blog: [ptch.de/b](https://ptch.de/b)
 - 🧪 Currently testing **Vibe Code** from Mistral, after long runs with Copilot and Codex
